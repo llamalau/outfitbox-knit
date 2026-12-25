@@ -1,0 +1,17 @@
+Music in the knit atelier
+
+Johann Sebastian Bach, Aria from the Goldberg Variations, BWV 988 (1741)
+Piano performed by Kimiko Ishizaka for the Open Goldberg Variations project (2012).
+Public domain composition. The recording is dedicated to the public domain
+under CC0 1.0 Universal.
+https://commons.wikimedia.org/wiki/File:Goldberg_Variations_01_Aria.ogg
+https://creativecommons.org/publicdomain/zero/1.0/
+
+atelier/audio/aria.mp3 is the stereo recording with shortened opening silence,
+a level adjustment and a gentle fade on the tail, encoded as MP3.
+
+Workshop sounds
+
+atelier/audio/workshop.wav contains mechanical, paper, cloth and wood effects
+created with OpenAI Sound for the atelier, edited, layered and mixed for play.
+The CC0 dedication above applies to the piano recording.
