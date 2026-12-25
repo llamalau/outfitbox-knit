@@ -1,0 +1,10 @@
+Momentum Human Rig (MHR)
+Copyright (c) Meta Platforms, Inc. and affiliates.
+Apache License 2.0; see mhr-LICENSE.txt.
+
+Modified by OutfitBox: converted v1.0.1 LOD3 FBX and model data to portable typed arrays.
+All45 identity basis vectors and nonzero skin weights are retained; facial expressions are omitted.
+Pose-corrective data, when included, is losslessly reorganized into sparse CSR matrices.
+No source mesh simplification or shape/weight quantization beyond native Float32.
+
+The captured standing preview includes an OutfitBox derivative of the MHR pose-corrective output. For this take, the corrective fields are projected onto a compact basis and quantized for browser playback.

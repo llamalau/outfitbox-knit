@@ -1,0 +1,12 @@
+Meadow 2 — photographed by Sergej Majboroda for Poly Haven.
+https://polyhaven.com/a/meadow_2
+The original capture was released under CC0 1.0 Universal.
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The meadow-sky and four meadow horizon images in public/atelier/exterior are
+derived from the 16,384 × 8,192 linear HDR panorama. The captured sun is
+aligned to the atelier windows. All five images share the same exposure,
+highlight compression and sRGB transfer. The overview covers the full sphere.
+Each numbered image spans 90 degrees of azimuth about its named compass
+bearing and is cropped from +26 to −32 degrees of elevation at 3,072 × 1,980 pixels.

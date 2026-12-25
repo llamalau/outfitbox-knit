@@ -1,0 +1,21 @@
+Tree Small 02 — Rico Cilliers / Poly Haven
+https://polyhaven.com/a/tree_small_02
+Licensed under CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+courtyard-tree.glb uses the metric tree mesh, bark and branch textures,
+and individual leaf colours and cutouts from the original asset. The mesh
+is simplified for the studio viewing distance. The canopy follows a
+selection of the original shoots. Each shoot uses the scanned leaf cutouts
+on a curved surface fitted to that shoot’s position and curvature. The
+colour and normal maps are resized and embedded for local display.
+
+Grass Medium 01 — Rob Tuytel (photography), Rico Cilliers (modeling) / Poly Haven
+https://polyhaven.com/a/grass_medium_01
+Licensed under CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+meadow-grass.glb combines three original seed-bearing tufts. The photographed
+green and dry colour maps are blended, and the original opacity is packed
+into a smaller colour texture. The courtyard reuses the same patch in
+different orientations and lengths along the meadow's edge.

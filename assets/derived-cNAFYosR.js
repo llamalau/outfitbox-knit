@@ -1,0 +1,1 @@
+import{t as e}from"./body-DyOEhTSv.js";var t=new WeakMap;function n(n){let r=t.get(n);return r||(r=new e(n),t.set(n,r)),r}export{n as t};

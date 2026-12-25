@@ -1,0 +1,19 @@
+MediaPipe Tasks Vision and Face Landmarker
+Copyright The MediaPipe Authors and Google LLC. Apache License, Version 2.0.
+License text: mhr-Apache-2.0.txt (the Apache License, Version 2.0).
+
+The JavaScript and WebAssembly runtime comes from @mediapipe/tasks-vision 1.2.3.
+The Face Landmarker float16 task bundle is served from OutfitBox with the runtime.
+Original model:
+https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task
+SHA-256: 64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff
+Face Mesh model card:
+https://storage.googleapis.com/mediapipe-assets/Model%20Card%20MediaPipe%20Face%20Mesh%20V2.pdf
+
+Hair segmentation model v1:
+https://storage.googleapis.com/mediapipe-models/image_segmenter/hair_segmenter/float32/1/hair_segmenter.tflite
+SHA-256: 2628cf3ce5f695f604cbea2841e00befcaa3624bf80caf3664bef2656d59bf84
+
+OutfitBox registers MediaPipe landmark identifiers to triangles on the MHR face.
+The facial colour interpolation table uses triangulated points and normals from
+the registered MHR surface. See the MHR notice for that geometry.

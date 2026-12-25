@@ -1,0 +1,1 @@
+import{t as e}from"./react-CMsP-hBN.js";var t=e(()=>({edges:[],reverse:!1}));function n(e,n=!1){let r=t.getState();r.reverse===n&&e.length===r.edges.length&&e.every((e,t)=>{let n=r.edges[t];return e.edge===n.edge&&e.start===n.start&&e.end===n.end})||t.setState({edges:e,reverse:n})}export{t as n,n as t};

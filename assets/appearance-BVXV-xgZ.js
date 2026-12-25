@@ -1,0 +1,1 @@
+var e=`#d5c6a8`;function t(t){return!t||t.toLowerCase()===`#b9bcc4`?e:t}function n(e){return{shape:{width:0,jaw:0},skinTone:!e||e===`#b9bcc4`?`#c9b7a5`:e}}export{n,t as r,e as t};

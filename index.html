@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>OutfitBox Knit</title>
+    <script>
+      // Apply the saved theme before first paint (the store keeps it in sync afterwards).
+      (function () {
+        var pref = 'system';
+        try {
+          var saved = localStorage.getItem('outfitbox-knit-preferences-v1') || localStorage.getItem('outfitbox-v1');
+          pref = (JSON.parse(saved || '{}').state || {}).theme || 'system';
+        } catch (e) {}
+        var dark = pref === 'dark' || (pref === 'system' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Baskervville:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="/outfitbox-knit/assets/index-C2AxHG6q.js"></script>
+    <link rel="modulepreload" crossorigin href="/outfitbox-knit/assets/jsx-runtime-CAOcoYVh.js">
+    <link rel="modulepreload" crossorigin href="/outfitbox-knit/assets/react-CMsP-hBN.js">
+    <link rel="modulepreload" crossorigin href="/outfitbox-knit/assets/body-DyOEhTSv.js">
+    <link rel="modulepreload" crossorigin href="/outfitbox-knit/assets/chart-C2vQxHBY.js">
+    <link rel="modulepreload" crossorigin href="/outfitbox-knit/assets/derived-cNAFYosR.js">
+    <link rel="modulepreload" crossorigin href="/outfitbox-knit/assets/engine-V4GBuhkq.js">
+    <link rel="modulepreload" crossorigin href="/outfitbox-knit/assets/preload-helper-DGi2U8_5.js">
+    <link rel="modulepreload" crossorigin href="/outfitbox-knit/assets/build-xjOa6MAR.js">
+    <link rel="modulepreload" crossorigin href="/outfitbox-knit/assets/bodies-BCwMYcL-.js">
+    <link rel="modulepreload" crossorigin href="/outfitbox-knit/assets/appearance-BVXV-xgZ.js">
+    <link rel="modulepreload" crossorigin href="/outfitbox-knit/assets/photoBackdrop-CR8pQ10K.js">
+    <link rel="modulepreload" crossorigin href="/outfitbox-knit/assets/dressFormNeckProfile-furapg9z.js">
+    <link rel="stylesheet" crossorigin href="/outfitbox-knit/assets/index-CqZWVLO2.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

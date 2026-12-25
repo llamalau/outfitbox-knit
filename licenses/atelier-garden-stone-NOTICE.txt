@@ -1,0 +1,21 @@
+Atelier garden materials by Rob Tuytel for Poly Haven
+
+White Sandstone Bricks
+https://polyhaven.com/a/white_sandstone_bricks
+
+Cobblestone Floor 03
+https://polyhaven.com/a/cobblestone_floor_03
+
+Brown Mud Leaves 01
+https://polyhaven.com/a/brown_mud_leaves_01
+
+Sandstone Cracks
+https://polyhaven.com/a/sandstone_cracks
+
+All four material scans are published under CC0 1.0 Universal.
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The garden-stone, garden-paving and garden-earth maps are resized WebP
+derivatives of the scans. The colour of the coping stones is adjusted
+from the sandstone surface scan. All surfaces use metric texture coordinates.

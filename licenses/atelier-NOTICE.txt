@@ -1,0 +1,29 @@
+Photographed studio light and materials distributed with the fitting atelier
+
+Brown Photostudio 06 — Sergej Majboroda
+https://polyhaven.com/a/brown_photostudio_06
+window-studio.hdr is a downsampled linear-HDR derivative of the 1K capture.
+
+Oak Veneer 01 — Jenelle van Heerden
+https://polyhaven.com/a/oak_veneer_01
+oak-grain.webp and oak-roughness.webp use the measured surface maps.
+The grain has been rotated to follow each plank, and its stain and finish adjusted.
+
+White Plaster 02 — Rob Tuytel
+https://polyhaven.com/a/white_plaster_02
+lime-plaster.webp is a colour-normalised and downsampled derivative of the diffuse map.
+
+These Poly Haven assets were published under CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Vintage sewing machine — Halil Kantarci, 2017
+https://sketchfab.com/3d-models/vintage-sewing-machine-4f6c74f9f904439b8554078d1be14821
+https://sketchfab.com/halilkantarci
+Licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+Source GLB distributed by Renderlyst via Objaverse
+https://renderlyst.site/models/vintage-sewing-machine
+sewing-machine.glb preserves the original mesh. OutfitBox converted the
+specular–glossiness material to metallic–roughness, packed the occlusion
+map, reduced the textures to 512 px, and applied the original metric scale.
+The tabletop contact shadow is a small additional mesh derived from the base perimeter.

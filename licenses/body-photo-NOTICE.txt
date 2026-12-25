@@ -1,0 +1,11 @@
+MediaPipe Pose Landmarker Lite
+Copyright The MediaPipe Authors and Google LLC. Apache License, Version 2.0.
+License text: mhr-Apache-2.0.txt (the Apache License, Version 2.0).
+
+OutfitBox serves the unmodified float16 version 1 task bundle, containing the
+pose detector and pose landmark detector, from the application origin.
+https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/1/pose_landmarker_lite.task
+SHA-256: 59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a
+Google's model card ("Licensed under", p. 2):
+https://storage.googleapis.com/mediapipe-assets/Model%20Card%20BlazePose%20GHUM%203D.pdf
+The JavaScript and WebAssembly runtime comes from @mediapipe/tasks-vision 1.2.3.

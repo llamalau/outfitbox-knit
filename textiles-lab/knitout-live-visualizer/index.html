@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knitout visualizer · OutfitBox</title>
+<style>body{font:16px system-ui;margin:0;color:#222;background:#faf9f6}header{padding:12px 20px;display:flex;gap:16px;align-items:center}canvas{width:100%;height:calc(100vh - 58px);display:block;background:white}output{margin-left:auto}</style>
+<header><label>Open knitout <input id="file" type="file" accept=".k,.knitout,text/plain"></label><output id="status" aria-live="polite">Choose a panel</output></header>
+<canvas class="ShowKnitout" aria-label="CMU knitout loop diagram"></canvas>
+<script src="parseKnitout.js"></script><script src="CellMachine.js"></script><script src="VectorTilesLib.js"></script><script src="VectorTiles.js"></script><script src="show-knitout.js"></script>
+<script type="module">
+const status = document.querySelector('#status');
+async function show(text, name) {
+  status.textContent = 'Drawing ' + name;
+  await new Promise(resolve => setTimeout(resolve, 20));
+  // CellMachine ignores Yarn headers. Apply their initial colours for display only.
+  const header = /^(;!knitout-\d+\r?\n(?:;;[^\n]*\n)*)/.exec(text);
+  if (header) {
+    const styles = [...header[0].matchAll(/^;;Yarn-(\d+): yarn (#[\da-f]{6})\s*$/gim)]
+      .map(([, carrier, colour]) => 'x-vis-color ' + colour + ' ' + carrier);
+    if (styles.length) text = header[0] + styles.join('\n') + '\n' + text.slice(header[0].length);
+  }
+  window.SK.parse(text, true, true);
+  status.textContent = name;
+}
+document.querySelector('#file').addEventListener('change', async e => {
+  const file = e.target.files[0];
+  if (file) await show(await file.text(), file.name);
+});
+const params = new URLSearchParams(location.hash.slice(1));
+const source = params.get('source');
+if (source) {
+  try {
+    const url = new URL(source);
+    if (url.protocol !== 'blob:' || url.origin !== location.origin) throw Error('Expected a local knitout file.');
+    const response = await fetch(url);
+    if (!response.ok) throw Error('Unable to read the panel.');
+    const text = await response.text();
+    URL.revokeObjectURL(source);
+    history.replaceState(null, '', location.pathname);
+    await show(text, params.get('name') || 'Panel.k');
+  } catch (error) { status.textContent = error.message; }
+}
+</script></html>

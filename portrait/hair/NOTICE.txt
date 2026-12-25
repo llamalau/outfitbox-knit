@@ -1,0 +1,20 @@
+Hairstyle meshes and strand textures adapted from the MakeHuman system asset pack (CC0 1.0).
+Source copyright holders credited at CC0 release: Data Collection AB, Joel Palmius, Jonas Hauquier.
+https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html
+https://files2.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip
+
+OutfitBox modifications: hair registered to the Meta MHR LOD3 reference scalp, fitted attachment anchors, colour-neutral textures, compressed runtime buffers.
+
+Original source file hashes (SHA-256)
+short01/short01.mhclo    ae1ffaa98da5753b803b3a173bede4895d2215e6bb94763f3765a71f0e984f35
+short01/short01.obj    d998d8416f9b5d5591f1d756f4d292288d000a6951bc0f4d2e8e72727bbc44fa
+short01/short01_diffuse.png    f34a0957184e3d1e911ed59245f874f8d4843f61ee44ff49f43edb4be0196949
+short02/short02.mhclo    625736cdb73e6d094df6e5a2df18f371781f1d2cd37b0ae15795c5d7051c3ec2
+short02/short02_diffuse.png    47fe33831a3929567c733356dd66243116e05df2ace1f884ddca0080b728229f
+short02/short02.obj    48f979114adfa712165a69cc55c45a70831af1fb3cba8e2a89120f0c87407b64
+afro01/afro_diffuse.png    dc0db7dd8a13802f02303ca7e49844b219e09db134471b7061538a8af8f7c7fb
+afro01/afro01.mhclo    9977bd4507e2dd1408504b7a39a6f585ffa2d3ba3aa40ad4bdc2844884bbebb5
+afro01/afro01.obj    8344fffef15120a05a89219f31184ca2958537223fa885c885137ad1e97edcb8
+long01/long01.obj    7f1d6dadbdf9e96435251955d6657e77ea5433c9bc7c85a5c5f5e4eae0cb9a8c
+long01/long01.mhclo    94ecbebfd834da2cbee2ce90b730972590eb22a252ecd9592038ea736e063646
+long01/long01_diffuse.png    e8dc25d90f8f62467e8630420e1240a400d070054fb7c3f1d3f7bf3e457d6c2c
