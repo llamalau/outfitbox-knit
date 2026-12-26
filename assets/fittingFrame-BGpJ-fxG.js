@@ -1,0 +1,1 @@
+function e(e,t=performance.now()){return e.freeze??(e.start==null?0:Math.min(1,Math.max(0,(t-e.start)/e.duration)))}var t=(e,t)=>t===`tubes`?e===`armhole`||e===`neck`:t!==`whole-garment`;export{t as n,e as t};

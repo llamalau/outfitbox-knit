@@ -27,3 +27,20 @@ sewing-machine.glb preserves the original mesh. OutfitBox converted the
 specular–glossiness material to metallic–roughness, packed the occlusion
 map, reduced the textures to 512 px, and applied the original metric scale.
 The tabletop contact shadow is a small additional mesh derived from the base perimeter.
+
+Book Encyclopedia Set 01 — John Malcolm
+https://polyhaven.com/a/book_encyclopedia_set_01
+atelier/models/book_encyclopedia_set_01 is the 1k glTF download, published by Poly Haven under CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Potted Plant 04 — James Ray Cock
+https://polyhaven.com/a/potted_plant_04
+Potted Plant 02 — Rico Cilliers
+https://polyhaven.com/a/potted_plant_02
+Calathea Orbifolia 01 — Rob Tuytel, Rico Cilliers
+https://polyhaven.com/a/calathea_orbifolia_01
+Anthurium Botany 01 — Rob Tuytel, Rico Cilliers
+https://polyhaven.com/a/anthurium_botany_01
+The four folders of those names under atelier/models are the 1k glTF downloads, reduced to the meshes in use
+and their colour maps, published by Poly Haven under CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
