@@ -17,6 +17,37 @@
         document.documentElement.dataset.theme = dark ? 'dark' : 'light';
       })();
     </script>
+    <script>
+      // Google Analytics (the property lauhitya.com uses), only on the public site: local, tailnet and test pages send nothing.
+      (function () {
+        if (!/(^|\.)llamalau\.github\.io$|(^|\.)lauhitya\.com$/.test(location.hostname) || navigator.webdriver) return;
+        var id = 'G-BE6KMDQ2LN', tag = document.createElement('script');
+        tag.async = true;
+        tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+        document.head.appendChild(tag);
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { dataLayer.push(arguments); };
+        gtag('js', new Date());
+        gtag('config', id, { send_page_view: false });
+        // The app routes by hash, so each station is reported as its own page. Share links carry a design in the
+        // hash: only the route name is sent.
+        var last;
+        function view() {
+          var route = (location.hash.match(/^#\/[a-z\/-]*/) || [''])[0];
+          if (route === last) return;
+          last = route;
+          gtag('event', 'page_view', { page_location: location.origin + location.pathname + route, page_title: document.title });
+        }
+        view();
+        addEventListener('hashchange', view);
+        addEventListener('popstate', view);
+        // The studio changes its route through the history API, which fires no event.
+        ['pushState', 'replaceState'].forEach(function (name) {
+          var original = history[name];
+          history[name] = function () { var result = original.apply(this, arguments); view(); return result; };
+        });
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Baskervville:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
